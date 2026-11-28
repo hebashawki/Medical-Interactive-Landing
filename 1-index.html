@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>السكري من النوع الثاني | عرض تعليمي تفاعلي</title>
+<meta name="description" content="صفحة تعليمية تفاعلية لعرض بحث طبي: مقدمة، آلية المرض، جداول مقارنة، العلاج، والمصادر.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#home" aria-label="الرئيسية">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2c3.5 4.4 6 7.7 6 11a6 6 0 0 1-12 0c0-3.3 2.5-6.6 6-11z"/></svg>
+    <span>دليل السكري</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="أقسام الصفحة">
+    <a href="#intro" data-link>المقدمة</a>
+    <a href="#mechanism" data-link>آلية المرض</a>
+    <a href="#compare" data-link>المقارنات</a>
+    <a href="#diagnosis" data-link>التشخيص</a>
+    <a href="#treatment" data-link>العلاج</a>
+    <a href="#media" data-link>الوسائط</a>
+    <a href="#sources" data-link>المصادر</a>
+  </nav>
+  <div class="tools">
+    <button class="icon-btn" id="themeBtn" aria-label="تبديل الوضع الليلي" title="الوضع الليلي">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="blob b1"></div><div class="blob b2"></div>
+    <div class="container hero-grid">
+      <div class="hero-text reveal">
+        <span class="chip">عرض بحثي تفاعلي · كلية الطب</span>
+        <h1>السكري من النوع الثاني<br><em>من الآلية إلى العلاج</em></h1>
+        <p class="lead">بديل عصري لشرائح PowerPoint: محتوى علمي منظم، مقارنات واضحة، ورسوم تفاعلية تساعد الطالب على الفهم والمراجعة بسرعة.</p>
+        <div class="cta">
+          <a class="btn primary" href="#intro">ابدأ العرض</a>
+          <a class="btn ghost" href="#sources">المصادر العلمية</a>
+        </div>
+      </div>
+      <div class="hero-art reveal" aria-hidden="true">
+        <svg viewBox="0 0 400 400" class="art">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--c1)"/><stop offset="1" stop-color="var(--c2)"/></linearGradient>
+          </defs>
+          <circle cx="200" cy="200" r="150" fill="url(#g1)" opacity=".12"/>
+          <circle cx="200" cy="200" r="110" fill="none" stroke="url(#g1)" stroke-width="3" stroke-dasharray="6 10" class="spin"/>
+          <path class="drop" d="M200 70c46 58 78 100 78 142a78 78 0 0 1-156 0c0-42 32-84 78-142z" fill="url(#g1)"/>
+          <path d="M150 215h30l14-30 22 62 16-32h18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" class="pulse"/>
+          <circle cx="82" cy="110" r="10" fill="var(--c2)" class="float f1"/>
+          <circle cx="330" cy="150" r="14" fill="var(--c1)" class="float f2"/>
+          <circle cx="320" cy="320" r="8" fill="var(--c2)" class="float f3"/>
+        </svg>
+      </div>
+    </div>
+    <div class="container stats">
+      <div class="stat reveal"><b data-count="537" data-suffix=" مليون">537 مليون</b><span>بالغ مصاب حول العالم (تقديرات 2021)</span></div>
+      <div class="stat reveal"><b data-count="90" data-suffix="%+">90%+</b><span>من الحالات من النوع الثاني</span></div>
+      <div class="stat reveal"><b data-count="6.7" data-decimals="1" data-suffix=" مليون">6.7 مليون</b><span>وفاة مرتبطة بالسكري في 2021</span></div>
+      <div class="stat reveal"><b data-count="45" data-suffix="%">45%</b><span>تقريبًا من المصابين غير مشخّصين</span></div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section" id="intro">
+    <div class="container">
+      <header class="sec-head reveal">
+        <span class="num">01</span>
+        <h2>المقدمة</h2>
+        <p>تعريف المرض وأهم عوامل الخطورة.</p>
+      </header>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" width="30" height="30"><path fill="currentColor" d="M5 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a1 1 0 0 1 1-1zm1 2v12h11V5zm0 14h11v-1H6zM8 7h7v2H8zm0 4h7v2H8z"/></svg></div>
+          <h3>التعريف</h3>
+          <p>السكري من النوع الثاني اضطراب أيضي مزمن يتميز بارتفاع سكر الدم نتيجة <strong>مقاومة الإنسولين</strong> مع نقص تدريجي في إفرازه من خلايا بيتا في البنكرياس.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" width="30" height="30"><path fill="currentColor" d="M12 2 1 21h22zm1 15h-2v-2h2zm0-4h-2V9h2z"/></svg></div>
+          <h3>عوامل الخطورة</h3>
+          <ul class="ticks">
+            <li>زيادة الوزن وتراكم الدهون في منطقة البطن</li>
+            <li>قلة النشاط البدني</li>
+            <li>التاريخ العائلي للمرض</li>
+            <li>التقدم في العمر</li>
+            <li>سكري الحمل أو تكيس المبايض سابقًا</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" width="30" height="30"><path fill="currentColor" d="M12 2a10 10 0 1 0 10 10h-2a8 8 0 1 1-8-8zm0 4a6 6 0 1 0 6 6h-2a4 4 0 1 1-4-4zm0 4a2 2 0 1 0 2 2l7-7-1.4-1.4L13.6 11A2 2 0 0 0 12 10z"/></svg></div>
+          <h3>أهداف العرض</h3>
+          <ul class="ticks">
+            <li>فهم آلية حدوث المرض</li>
+            <li>مقارنة النوع الأول بالنوع الثاني</li>
+            <li>معرفة معايير التشخيص</li>
+            <li>التعرف على الخيارات العلاجية الرئيسية</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MECHANISM -->
+  <section class="section alt" id="mechanism">
+    <div class="container">
+      <header class="sec-head reveal">
+        <span class="num">02</span>
+        <h2>آلية المرض</h2>
+        <p>اختر مرحلة لتعرض تفاصيلها.</p>
+      </header>
+      <div class="tabs reveal" role="tablist" aria-label="مراحل المرض">
+        <button role="tab" aria-selected="true" data-tab="0">1 · مقاومة الإنسولين</button>
+        <button role="tab" aria-selected="false" data-tab="1">2 · فرط الإفراز</button>
+        <button role="tab" aria-selected="false" data-tab="2">3 · فشل خلايا بيتا</button>
+      </div>
+      <div class="tab-panels reveal">
+        <div class="panel active" data-panel="0">
+          <div class="panel-grid">
+            <div>
+              <h3>مقاومة الإنسولين</h3>
+              <p>تقل استجابة العضلات والكبد والنسيج الدهني للإنسولين، فيقل دخول الجلوكوز إلى الخلايا ويزداد إنتاج الكبد للجلوكوز.</p>
+              <ul class="ticks">
+                <li>انخفاض امتصاص الجلوكوز في العضلات</li>
+                <li>زيادة تكوين الجلوكوز في الكبد</li>
+                <li>زيادة تحلل الدهون وارتفاع الأحماض الدهنية الحرة</li>
+              </ul>
+            </div>
+            <figure class="flow" aria-label="مخطط مبسط">
+              <div class="node">إنسولين</div><div class="arrow">⟵</div><div class="node warn">مستقبل أقل استجابة</div><div class="arrow">⟵</div><div class="node bad">جلوكوز أعلى في الدم</div>
+            </figure>
+          </div>
+        </div>
+        <div class="panel" data-panel="1">
+          <div class="panel-grid">
+            <div>
+              <h3>فرط إفراز الإنسولين التعويضي</h3>
+              <p>يعوّض البنكرياس مقاومة الإنسولين بزيادة الإفراز، فيبقى سكر الدم قريبًا من الطبيعي لفترة قد تمتد سنوات دون أعراض.</p>
+              <ul class="ticks">
+                <li>ارتفاع مستوى الإنسولين في الدم</li>
+                <li>مرحلة ما قبل السكري</li>
+                <li>غالبًا بلا أعراض واضحة</li>
+              </ul>
+            </div>
+            <figure class="flow">
+              <div class="node">مقاومة أعلى</div><div class="arrow">⟵</div><div class="node warn">إفراز أعلى</div><div class="arrow">⟵</div><div class="node">سكر شبه طبيعي</div>
+            </figure>
+          </div>
+        </div>
+        <div class="panel" data-panel="2">
+          <div class="panel-grid">
+            <div>
+              <h3>فشل خلايا بيتا التدريجي</h3>
+              <p>مع الوقت تضعف قدرة خلايا بيتا على مواكبة الطلب، فينخفض الإفراز ويظهر ارتفاع سكر الدم المزمن.</p>
+              <ul class="ticks">
+                <li>سمّية الجلوكوز والدهون للخلايا</li>
+                <li>ارتفاع السكر الصائم وبعد الأكل</li>
+                <li>ظهور المضاعفات على المدى الطويل</li>
+              </ul>
+            </div>
+            <figure class="flow">
+              <div class="node warn">إجهاد الخلايا</div><div class="arrow">⟵</div><div class="node bad">نقص الإفراز</div><div class="arrow">⟵</div><div class="node bad">سكري واضح</div>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc reveal" id="acc">
+        <h3>المضاعفات (اضغط لعرض التفاصيل)</h3>
+        <details open>
+          <summary>مضاعفات الأوعية الدقيقة</summary>
+          <p>اعتلال الشبكية، اعتلال الكلية السكري، واعتلال الأعصاب الطرفية. التحكم الجيد في السكر وضغط الدم يقلل خطرها.</p>
+        </details>
+        <details>
+          <summary>مضاعفات الأوعية الكبيرة</summary>
+          <p>زيادة خطر أمراض القلب والشرايين التاجية والسكتة الدماغية وأمراض الشرايين الطرفية.</p>
+        </details>
+        <details>
+          <summary>القدم السكرية</summary>
+          <p>تقرحات بسبب ضعف الإحساس وسوء التروية الدموية، والفحص الدوري للقدم جزء أساسي من المتابعة.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section class="section" id="compare">
+    <div class="container">
+      <header class="sec-head reveal">
+        <span class="num">03</span>
+        <h2>الجداول والمقارنات</h2>
+        <p>قارن بين النوعين، أو اعرض الفروق فقط.</p>
+      </header>
+      <div class="toolbar reveal">
+        <label class="switch"><input type="checkbox" id="diffOnly"><span class="knob"></span><span>إبراز الفروق الجوهرية فقط</span></label>
+      </div>
+      <div class="table-wrap reveal">
+        <table class="cmp" id="cmpTable">
+          <thead><tr><th>المحور</th><th>النوع الأول</th><th>النوع الثاني</th></tr></thead>
+          <tbody>
+            <tr data-key="1"><th scope="row">السبب الأساسي</th><td>تدمير مناعي ذاتي لخلايا بيتا</td><td>مقاومة الإنسولين مع قصور نسبي في الإفراز</td></tr>
+            <tr data-key="1"><th scope="row">مستوى الإنسولين</th><td>منخفض جدًا أو غائب</td><td>طبيعي أو مرتفع في البداية ثم ينخفض</td></tr>
+            <tr data-key="0"><th scope="row">سن الظهور الشائع</th><td>الطفولة والمراهقة غالبًا</td><td>البالغون غالبًا، ويزداد بين الشباب</td></tr>
+            <tr data-key="1"><th scope="row">البداية</th><td>مفاجئة وأعراضها واضحة</td><td>تدريجية وقد تمر سنوات دون أعراض</td></tr>
+            <tr data-key="1"><th scope="row">العلاج بالإنسولين</th><td>ضروري من البداية</td><td>قد يلزم في مراحل متقدمة</td></tr>
+            <tr data-key="0"><th scope="row">الوزن عند التشخيص</th><td>غالبًا طبيعي أو نحيف</td><td>غالبًا زيادة وزن أو سمنة</td></tr>
+            <tr data-key="1"><th scope="row">الأجسام المضادة</th><td>توجد غالبًا</td><td>غير موجودة عادة</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="chart-card reveal">
+        <h3>تأثير نمط الحياة على خطر الإصابة (رسم توضيحي)</h3>
+        <p class="muted">الأرقام في الرسم لأغراض الشرح فقط وتحتاج إلى استبدالها ببيانات الدراسة المعتمدة.</p>
+        <div class="bars" id="bars" role="img" aria-label="رسم أعمدة توضيحي">
+          <div class="bar-row"><span>نشاط بدني منتظم</span><div class="bar"><i style="--w:38%"></i></div><b>38%</b></div>
+          <div class="bar-row"><span>تغذية متوازنة</span><div class="bar"><i style="--w:52%"></i></div><b>52%</b></div>
+          <div class="bar-row"><span>إنقاص الوزن 5-7%</span><div class="bar"><i style="--w:58%"></i></div><b>58%</b></div>
+          <div class="bar-row"><span>الجمع بين الثلاثة</span><div class="bar"><i style="--w:72%"></i></div><b>72%</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIAGNOSIS -->
+  <section class="section alt" id="diagnosis">
+    <div class="container">
+      <header class="sec-head reveal">
+        <span class="num">04</span>
+        <h2>معايير التشخيص</h2>
+        <p>حرّك المؤشر لمعرفة التصنيف حسب نسبة الهيموغلوبين السكري (HbA1c).</p>
+      </header>
+      <div class="diag reveal">
+        <div class="gauge">
+          <div class="scale"><span class="seg ok"></span><span class="seg pre"></span><span class="seg dm"></span><div class="thumb" id="thumb"></div></div>
+          <input type="range" id="a1c" min="4" max="10" step="0.1" value="5.4" aria-label="قيمة HbA1c">
+          <div class="readout"><b id="a1cVal">5.4%</b><span id="a1cTxt" class="tag ok">ضمن الحدود الطبيعية</span></div>
+          <div class="legend"><span><i class="l1"></i>أقل من 5.7%</span><span><i class="l2"></i>5.7 – 6.4%</span><span><i class="l3"></i>6.5% فأكثر</span></div>
+          <p class="hint">يتغير التصنيف مباشرة مع حركة المؤشر.</p>
+        </div>
+        <div class="crit">
+          <h3>القيم المعتمدة للتشخيص</h3>
+          <table class="mini">
+            <thead><tr><th>الاختبار</th><th>طبيعي</th><th>ما قبل السكري</th><th>سكري</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">HbA1c</th><td>أقل من 5.7%</td><td>5.7 – 6.4%</td><td>6.5% فأكثر</td></tr>
+              <tr><th scope="row">سكر صائم (mg/dL)</th><td>أقل من 100</td><td>100 – 125</td><td>126 فأكثر</td></tr>
+              <tr><th scope="row">اختبار التحمل بعد ساعتين</th><td>أقل من 140</td><td>140 – 199</td><td>200 فأكثر</td></tr>
+            </tbody>
+          </table>
+          <p class="note">للتوضيح التعليمي فقط، ولا يغني عن تقييم الطبيب. يحتاج التشخيص عادة إلى تأكيد باختبار ثانٍ ما لم تكن الأعراض واضحة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TREATMENT -->
+  <section class="section" id="treatment">
+    <div class="container">
+      <header class="sec-head reveal">
+        <span class="num">05</span>
+        <h2>الخيارات العلاجية</h2>
+        <p>صفّ حسب فئة الدواء.</p>
+      </header>
+      <div class="filters reveal" id="filters">
+        <button class="pill active" data-f="all">الكل</button>
+        <button class="pill" data-f="oral">أقراص</button>
+        <button class="pill" data-f="inj">حقن</button>
+        <button class="pill" data-f="life">نمط الحياة</button>
+      </div>
+      <div class="tgrid" id="tgrid">
+        <article class="tcard reveal" data-cat="life"><h4>تعديل نمط الحياة</h4><p>غذاء صحي، نشاط بدني ١٥٠ دقيقة أسبوعيًا تقريبًا، وإنقاص الوزن عند الحاجة. هو الأساس في كل المراحل.</p><span class="tag">خط أول</span></article>
+        <article class="tcard reveal" data-cat="oral"><h4>ميتفورمين</h4><p>يقلل إنتاج الكبد للجلوكوز ويحسّن حساسية الإنسولين. غالبًا الخيار الدوائي الأول.</p><span class="tag">أقراص</span></article>
+        <article class="tcard reveal" data-cat="oral"><h4>مثبطات SGLT2</h4><p>تزيد إخراج الجلوكوز في البول، ولها فائدة للقلب والكلى لدى فئات من المرضى.</p><span class="tag">أقراص</span></article>
+        <article class="tcard reveal" data-cat="inj"><h4>منبهات مستقبل GLP-1</h4><p>تحفّز إفراز الإنسولين المعتمد على الجلوكوز وتقلل الشهية وتساعد على خفض الوزن.</p><span class="tag">حقن</span></article>
+        <article class="tcard reveal" data-cat="oral"><h4>السلفونيل يوريا</h4><p>تحفّز إفراز الإنسولين من خلايا بيتا، مع الانتباه لخطر نقص السكر وزيادة الوزن.</p><span class="tag">أقراص</span></article>
+        <article class="tcard reveal" data-cat="inj"><h4>الإنسولين</h4><p>يُستخدم عند عدم كفاية الخيارات الأخرى أو في الحالات المتقدمة، بجرعات تُضبط حسب القياسات.</p><span class="tag">حقن</span></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEDIA PLACEHOLDERS -->
+  <section class="section alt" id="media">
+    <div class="container">
+      <header class="sec-head reveal">
+        <span class="num">06</span>
+        <h2>الصور والفيديوهات والروابط</h2>
+        <p>أماكن جاهزة لإضافة محتوى المشروع.</p>
+      </header>
+      <div class="media-grid">
+        <figure class="ph reveal">
+          <div class="ph-box"><svg viewBox="0 0 24 24" width="40" height="40"><path fill="currentColor" d="M21 19V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2zM8.5 13.5l2.5 3 3.5-4.5 4.5 6H5z"/></svg></div>
+          <figcaption>مكان صورة توضيحية<br><small>مثال: رسم لآلية عمل الإنسولين</small></figcaption>
+        </figure>
+        <figure class="ph video reveal">
+          <div class="ph-box"><svg viewBox="0 0 24 24" width="48" height="48"><path fill="currentColor" d="M8 5v14l11-7z"/></svg></div>
+          <figcaption>مكان فيديو شرح<br><small>يمكن تضمين فيديو من YouTube أو ملف محلي</small></figcaption>
+        </figure>
+        <figure class="ph reveal">
+          <div class="ph-box"><svg viewBox="0 0 24 24" width="40" height="40"><path fill="currentColor" d="M3 17h2v4h14v-4h2v6H3zM11 3h2v10l3.5-3.5 1.4 1.4L12 16.8 6.1 10.9l1.4-1.4L11 13z"/></svg></div>
+          <figcaption>مكان رابط أو ملف<br><small>مثال: ورقة بحثية أو دليل إرشادي</small></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOURCES -->
+  <section class="section" id="sources">
+    <div class="container">
+      <header class="sec-head reveal">
+        <span class="num">07</span>
+        <h2>المصادر العلمية</h2>
+        <p>مراجع عامة يمكن استبدالها أو الإضافة عليها.</p>
+      </header>
+      <ol class="refs reveal">
+        <li><a href="https://www.who.int/news-room/fact-sheets/detail/diabetes" target="_blank" rel="noopener">منظمة الصحة العالمية: صحيفة وقائع عن السكري</a></li>
+        <li><a href="https://diabetesatlas.org" target="_blank" rel="noopener">الاتحاد الدولي للسكري: IDF Diabetes Atlas</a></li>
+        <li><a href="https://diabetesjournals.org/care" target="_blank" rel="noopener">ADA: Diabetes Care وStandards of Care in Diabetes</a></li>
+      </ol>
+      <p class="note reveal">هذه الصفحة نموذج توضيحي لأسلوب العرض. المحتوى الطبي مختصر ويُستبدل بمحتوى مشروعك البحثي.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <span>تصميم وتطوير: هبة شوقي · HTML · CSS · JavaScript</span>
+    <a href="#home" class="totop">للأعلى ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
